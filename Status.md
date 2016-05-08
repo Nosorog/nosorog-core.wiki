@@ -1,5 +1,3 @@
-`foo`
-
 <table style="background-color: white">
   <tr>
     <th colspan="2">Feature</th>
