@@ -1,1 +1,1 @@
-Welcome to the nosorog-core wiki!
+[Feature status](Status)
